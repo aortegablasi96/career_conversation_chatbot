@@ -26,4 +26,4 @@ next reconsidered, not before.
 
 | Record | Status | Decision |
 | --- | --- | --- |
-| [ADR-001](ADR-001-each-role-is-a-skill-and-behaviour-is-built-from-a-spec.md) | Proposed | Eight roles in four categories, one skill each in `.claude/skills/<category>-<role>/`; the flow is written only in `CLAUDE.md`; behaviour is built from an approved spec in `specs/` |
+| [ADR-001](ADR-001-each-role-is-a-skill-and-behaviour-is-built-from-a-spec.md) | [Accepted](https://github.com/aortegablasi96/career_conversation_chatbot/pull/12#issuecomment-8293056756) | Eight roles in four categories, one skill each in `.claude/skills/<category>-<role>/`; the flow is written only in `CLAUDE.md`; behaviour is built from an approved spec in `specs/` |
