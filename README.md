@@ -63,6 +63,7 @@ disconnects first, since the server then cancels the run.
 
 ```
 career_conversation_chatbot/
+├── .claude/skills/   # The roles the work is done in, one Claude Code skill each
 ├── .github/          # Issue and pull request templates
 ├── backend/          # Python backend (FastAPI + LangGraph + agents)
 ├── docs/decisions/   # Architecture decision records (ADRs)
