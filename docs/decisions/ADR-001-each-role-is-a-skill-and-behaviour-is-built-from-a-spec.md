@@ -1,6 +1,6 @@
 # ADR-001: Each role is a skill, and behaviour is built from an approved spec
 
-Status: Proposed
+Status: Accepted
 
 Date: 2027-01-01
 
@@ -76,3 +76,4 @@ several issues. Not chosen by the owner.
 ## History
 
 - **2027-01-01.** Written as `Proposed`, for #6.
+- **2027-01-02.** [Accepted by the owner](https://github.com/aortegablasi96/career_conversation_chatbot/pull/12#issuecomment-8293056756), on #12.
