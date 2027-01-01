@@ -63,8 +63,11 @@ disconnects first, since the server then cancels the run.
 
 ```
 career_conversation_chatbot/
+├── .github/          # Issue and pull request templates
 ├── backend/          # Python backend (FastAPI + LangGraph + agents)
-└── frontend/         # Next.js frontend
+├── docs/decisions/   # Architecture decision records (ADRs)
+├── frontend/         # Next.js frontend
+└── specs/            # What the chatbot should do, one spec per capability
 ```
 
 See [`backend/README.md`](backend/README.md) and [`frontend/README.md`](frontend/README.md) for details on each service.
