@@ -100,8 +100,8 @@ All agents use the OpenAI Agents SDK (`from agents import Agent, Runner, functio
 
 | Agent | Model | Role |
 |---|---|---|
-| `filter_agent` | `gpt-4.1-nano` | Classifies intent, detects language/follow-up; structured `FilterOutput`; uses in-memory prompt caching |
-| `query_normalizer_agent` | `gpt-4.1-nano` | Translates + expands query for retrieval; structured `QueryNormalizedOutput` |
+| `filter_agent` | `gpt-6-luna` | Classifies intent, detects language/follow-up; structured `FilterOutput` |
+| `query_normalizer_agent` | `gpt-6-luna` | Translates + expands query for retrieval; structured `QueryNormalizedOutput` |
 | `contact_agent` | `gpt-4o-mini` | Collects contact info, calls `RecordUserDetailsTool` (Pushover) |
 | `conversation_agent` | `gpt-4o-mini` | Answers as Andreu using retrieved docs; calls `RecordQuestionsTool` for unknowns |
 

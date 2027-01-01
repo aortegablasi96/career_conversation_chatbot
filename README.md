@@ -50,7 +50,7 @@ disconnects first, since the server then cancels the run.
 | Frontend | Next.js 15, React 19, TypeScript, Tailwind CSS 4 |
 | API | FastAPI |
 | Orchestration | LangGraph |
-| Agents | OpenAI Agents SDK (gpt-4.1-nano / gpt-4o-mini) |
+| Agents | OpenAI Agents SDK (gpt-6-luna / gpt-4o-mini) |
 | Embeddings | OpenAI text-embedding-3-small |
 | Vector DB | Chroma |
 | Retrieval | Hybrid semantic + BM25, reranked by Cohere |
