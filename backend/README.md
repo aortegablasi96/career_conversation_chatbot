@@ -94,7 +94,7 @@ Each graph node delegates to one or more OpenAI Agents SDK agents. All agents us
 
 ```
 filter node
-  └─ FilterAgent (gpt-4.1-nano)
+  └─ FilterAgent (gpt-6-luna)
        Reads: query, messages (history), active_topic, active_entity
        Writes: filter_validation, filter_classification, detected_language,
                is_followup, active_topic, active_entity
@@ -111,7 +111,7 @@ filter node
        │                                                → Pushover notification.
        │
        └── filter_classification == "info" ──► info node
-                                                ├─ QueryNormalizerAgent (gpt-4.1-nano)
+                                                ├─ QueryNormalizerAgent (gpt-6-luna)
                                                 │    Reads: query, detected_language,
                                                 │           is_followup, active_topic,
                                                 │           active_entity, messages

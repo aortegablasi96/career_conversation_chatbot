@@ -27,3 +27,4 @@ next reconsidered, not before.
 | Record | Status | Decision |
 | --- | --- | --- |
 | [ADR-001](ADR-001-each-role-is-a-skill-and-behaviour-is-built-from-a-spec.md) | [Accepted](https://github.com/aortegablasi96/career_conversation_chatbot/pull/12#issuecomment-8293056756) | Eight roles in four categories, one skill each in `.claude/skills/<category>-<role>/`; the flow is written only in `CLAUDE.md`; behaviour is built from an approved spec in `specs/` |
+| [ADR-002](ADR-002-the-agents-use-gpt-6-luna-without-reasoning.md) | Proposed | The agents use `gpt-6-luna` with no reasoning: the filter and the query normalizer now, the contact and conversation agents before 2027-01-14 |

@@ -1,12 +1,13 @@
 from typing import Literal, Optional
 from agents import Agent, ModelSettings
+from openai.types.shared import Reasoning
 from pydantic import BaseModel, Field
 
 from dotenv import load_dotenv
 
 load_dotenv(override=True)
 
-MODEL = "gpt-4.1-nano"
+MODEL = "gpt-6-luna"
 
 INSTRUCTIONS = """
 You are an intent classifier for a Career Chatbot representing Andreu Ortega.
@@ -148,5 +149,5 @@ filter_agent = Agent(
     instructions=INSTRUCTIONS,
     model=MODEL,
     output_type=FilterOutput,
-    model_settings=ModelSettings(temperature=0, max_tokens=500, prompt_cache_retention="in_memory"),
+    model_settings=ModelSettings(reasoning=Reasoning(effort="none"), max_tokens=500),
 )
