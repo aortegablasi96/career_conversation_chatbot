@@ -161,13 +161,13 @@ The work is spec-driven: **what the chatbot should do is written and approved as
 
 ### Roles
 
-Each role is a skill at `.claude/skills/<category>-<role>/SKILL.md`, started by the role's name (`/architect`). Read the skill before acting in its role. **None is written yet:** until the issue in the last column is done, work from this table.
+Each role is a skill at `.claude/skills/<category>-<role>/SKILL.md`, started by the role's name (`/architect`). Read the skill before acting in its role. Where the last column still says "to write", work from this table until that issue is done.
 
 | Category | Role | Owns | Skill |
 |---|---|---|---|
-| Workflow | Designer | The specs: what the chatbot answers, refuses, asks and shows, and the cases that prove it | to write, #7 |
-| Workflow | Architect | The graph, agents and models, retrieval, the API contract, dependencies, hosting; the ADRs and this file; whether a refactor is worth it | to write, #7 |
-| Workflow | Tester | Checking a change against its story and spec, including follow-ups and all four languages | to write, #7 |
+| Workflow | Designer | The specs: what the chatbot answers, refuses, asks and shows, and the cases that prove it | `/designer` |
+| Workflow | Architect | The graph, agents and models, retrieval, the API contract, dependencies, hosting; the ADRs and this file; whether a refactor is worth it | `/architect` |
+| Workflow | Tester | Checking a change against its story and spec, including follow-ups and all four languages | `/tester` |
 | Execution | Backend Builder | FastAPI, LangGraph, the agents and their prompts, ingestion and the rebuilt storage, Telegram | to write, #8 |
 | Execution | Frontend Builder | The Next.js chat: streaming, loading and error states, accessibility | to write, #8 |
 | Project management | Issue Writer | Epics, stories and bugs, each criterion traced to its source | to write, #9 |
